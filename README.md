@@ -4,8 +4,9 @@
 - 👀 I’m interested in - Full Stack Development
 - 🌱 I’m currently learning - DSA
 - 🎓 I’m pursuing B.Tech GITAM UNIVERSITY,AP
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harshita-83&label=Profile%20views&color=0e75b6&style=flat" alt="harshita-83" /> </p>
 # R Harshita
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=harshita-83&label=Profile%20views&color=0e75b6&style=flat" alt="harshita-83" /> </p>
+
 
 
 # 💻 Tech Stack:
