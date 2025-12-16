@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm HARSHITA RATNALA</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-- 👋 Hi, I’m Ratnala Harshita
 - 👀 I’m interested in - Full Stack Development
 - 🌱 I’m currently learning - DSA
 - 🎓 I’m pursuing B.Tech GITAM UNIVERSITY,AP
